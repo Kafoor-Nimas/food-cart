@@ -1,0 +1,15 @@
+.product-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+.cart-count {
+  background-color: yellowgreen;
+  padding: 5px;
+  border-radius: 50%;
+  height: 26px;
+  width: 25px;
+  display: inline-block;
+  text-align: center;
+}
